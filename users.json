@@ -1,0 +1,14 @@
+{
+    "Agnes_Admin": {
+        "password": "1432",
+        "display_name": "Agnes",
+        "avatar": "Agnes_Admin_images.jpg",
+        "liked_songs": [],
+        "settings": {
+            "primary_color": "#ff2a5f",
+            "bg_color": "#100004",
+            "audio_quality": "high",
+            "performance": "low"
+        }
+    }
+}
